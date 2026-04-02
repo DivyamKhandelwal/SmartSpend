@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💳 EXPENCE Tracker Application
 
 **Take control of your finances.** This comprehensive Expense Tracker application allows users to log daily spending, categorize expenses, and visualize financial habits through dynamic, interactive charts. Built with security and scalability in mind using Flask and SQLite.
@@ -172,3 +173,6 @@ This project is licensed under the MIT License. See the LICENSE file for details
 For queries or suggestions:
 📧 anshitaanshi2005@gmail.com
 
+=======
+# SmartSpend
+>>>>>>> 69fd3124607df79e000a8af8840df673243a8631
